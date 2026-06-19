@@ -1,4 +1,4 @@
-ADVANCED MICRO LEARNING PLATFORM - PHP + MYSQL + XAMPP
+ADVANCED MICRO LEARNING PLATFORM 
 ======================================================
 
 Project Type:
